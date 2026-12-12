@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/arabiyaniuzair/Leetcode/tree/master/0213-house-robber-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/arabiyaniuzair/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [1463-cherry-pickup-ii](https://github.com/arabiyaniuzair/Leetcode/tree/master/1463-cherry-pickup-ii) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/arabiyaniuzair/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -51,4 +52,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/arabiyaniuzair/Leetcode/tree/master/0203-remove-linked-list-elements) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/arabiyaniuzair/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+## Hash Table
+|  |
+| ------- |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/arabiyaniuzair/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 <!---LeetCode Topics End-->
